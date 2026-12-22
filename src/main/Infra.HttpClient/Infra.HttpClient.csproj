@@ -11,6 +11,7 @@
         <PackageReference Include="Polly" />
         <PackageReference Include="Refit" />
         <PackageReference Include="Refit.HttpClientFactory" />
+        <PackageReference Include="Refit.HttpClientFactory.Reflection" />
     </ItemGroup>
 
     <ItemGroup>

@@ -16,7 +16,9 @@
 
     <ItemGroup>
         <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" />
-        <PackageReference Include="Microsoft.AspNetCore.OpenApi" />
+        <!-- Transitive dep of Microsoft.IdentityModel.Tokens, pinned forward to clear NU1903
+             (GHSA-jhxf-6qff-p2jg). Drop once IdentityModel requires >= 10.0.16. -->
+        <PackageReference Include="Microsoft.Bcl.Cryptography" />
         <PackageReference Include="Swashbuckle.AspNetCore" />
         <PackageReference Include="Swashbuckle.AspNetCore.Annotations" />
     </ItemGroup>
